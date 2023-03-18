@@ -1,5 +1,5 @@
-# <QFuture> AND <QtConcurrent>
-## QtConcurrent::run 相关问题
+# <QFuture>&<QtConcurrent>
+## QtConcurrent::run相关问题
 当使用函数
 `QFuture<T> future = QtConcurrent::run([&]() {
     //code here
